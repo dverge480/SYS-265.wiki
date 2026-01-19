@@ -46,6 +46,7 @@ DNS should be set to the IP of the new DNS server
 Hostname should be mgmt01-firstname
 Join it to your domain
 
+<img width="958" height="343" alt="image" src="https://github.com/user-attachments/assets/938e53b8-5dfb-4d7b-9ba4-be5dd41b9862" />
 
 
 
