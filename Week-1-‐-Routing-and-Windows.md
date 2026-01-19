@@ -48,6 +48,10 @@ Join it to your domain
 
 <img width="958" height="343" alt="image" src="https://github.com/user-attachments/assets/938e53b8-5dfb-4d7b-9ba4-be5dd41b9862" />
 
+Now add AD01 to mgnmt server
 
+<img width="887" height="93" alt="image" src="https://github.com/user-attachments/assets/b1af2bf2-e3d7-4203-a1e0-03c6268795d7" />
+
+Create the AAAA and PTR records on the AD01 DNS Manager
 
 
