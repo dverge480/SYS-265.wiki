@@ -7,3 +7,6 @@ Figure out how to enable SNMP services on pfSense.  Fill out the SNMP Daemon set
 
 
 
+Setup nmon01-dylan and ssh into it
+<img width="645" height="136" alt="image" src="https://github.com/user-attachments/assets/e9f18cf3-ae11-48ca-a3ac-b91c46bca54c" />
+
