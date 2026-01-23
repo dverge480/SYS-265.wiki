@@ -18,3 +18,8 @@ On Web01-Dylan install snmp using these commands:
 
 <img width="402" height="219" alt="image" src="https://github.com/user-attachments/assets/57e90b89-325d-4832-a6e8-56c8aec9d114" />
 
+
+
+Install SNMP Service on AD, and SNMP Tools on MGMT. Go to the service on both Computer Management > Security > Add the group SYS265.
+
+Enable Remote Management on AD01 with Remote PowerShell as well.
