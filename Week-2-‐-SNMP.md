@@ -13,3 +13,8 @@ Setup nmon01-dylan and ssh into it
 execute "sudo dnf -y install net-snmp-utils" and "sudo dnf install -y dnsutils"
 
 Now SNMP is setup.
+
+On Web01-Dylan install snmp using these commands:
+
+<img width="402" height="219" alt="image" src="https://github.com/user-attachments/assets/57e90b89-325d-4832-a6e8-56c8aec9d114" />
+
