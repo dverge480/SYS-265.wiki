@@ -36,6 +36,12 @@ sudo vi /etc/cloud/cloud.cfg
 sudo apt-get install realmd
 realm discover dylan.local
 ```
+Install further packages
 
+```text
+sudo apt-get update
+sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
+sudo realm join savannah.local
+```
 
 
