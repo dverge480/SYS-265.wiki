@@ -71,5 +71,3 @@ Verify Docker compose is installed:
 
 <img width="638" height="141" alt="image" src="https://github.com/user-attachments/assets/afefa0f3-15a8-4ebd-abdd-ca30a6a07b4f" />
 
-
-
