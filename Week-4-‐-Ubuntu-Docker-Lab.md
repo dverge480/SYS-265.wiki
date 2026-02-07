@@ -44,7 +44,7 @@ sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin od
 sudo realm join dylan.local
 ```
 
-###Test Connectivity
+### Test Connectivity
 
 
 <img width="726" height="622" alt="image" src="https://github.com/user-attachments/assets/7c7ea8bd-f187-45ee-83f6-fd07ebcef6f7" />
