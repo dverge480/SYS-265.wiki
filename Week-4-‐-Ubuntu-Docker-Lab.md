@@ -14,5 +14,15 @@ ip route show
 <img width="1262" height="413" alt="image" src="https://github.com/user-attachments/assets/ff7cea4c-d7c2-4b33-aa42-93059134c10b" />
 
 
+cd ~
+cd /etc/netplan
+sudo vi /etc/hostname
+
+ubuntu should be the only phrase in the file, change it to docker01-dylan
+
+
+
+
+
 
 
