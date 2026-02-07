@@ -9,3 +9,10 @@ sudo vi 00-installer-config.yaml
 sudo netplan apply
 ip addr
 ip route show
+
+
+<img width="1262" height="413" alt="image" src="https://github.com/user-attachments/assets/ff7cea4c-d7c2-4b33-aa42-93059134c10b" />
+
+
+
+
