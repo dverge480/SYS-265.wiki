@@ -41,7 +41,16 @@ Install further packages
 ```text
 sudo apt-get update
 sudo apt install sssd sssd-tools libnss-sss libpam-sss adcli samba-common-bin oddjob oddjob-mkhomedir packagekit
-sudo realm join savannah.local
+sudo realm join dylan.local
 ```
+
+###Test Connectivity
+
+
+<img width="726" height="622" alt="image" src="https://github.com/user-attachments/assets/7c7ea8bd-f187-45ee-83f6-fd07ebcef6f7" />
+
+
+
+
 
 
