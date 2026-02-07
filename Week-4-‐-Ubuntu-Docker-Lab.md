@@ -50,6 +50,24 @@ sudo realm join dylan.local
 <img width="726" height="622" alt="image" src="https://github.com/user-attachments/assets/7c7ea8bd-f187-45ee-83f6-fd07ebcef6f7" />
 
 
+### Installing Docker
+
+```text
+sudo apt install -y ca-certificates curl gnupg lsb-release
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+sudo apt install docker-ce
+sudo systemctl status docker
+```
+
+
+
+
+<img width="1290" height="391" alt="image" src="https://github.com/user-attachments/assets/f7152989-12a2-46d0-b68f-870962af27cd" />
+
+
+
+
 
 
 
