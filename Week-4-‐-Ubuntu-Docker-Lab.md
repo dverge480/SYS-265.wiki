@@ -8,10 +8,11 @@ sudo vi 00-installer-config.yaml
 
 <img width="379" height="246" alt="image" src="https://github.com/user-attachments/assets/6fcc2f05-09e9-49c7-a265-38a40756c58c" />
 
+```text
 sudo netplan apply
 ip addr
 ip route show
-
+```
 
 <img width="1262" height="413" alt="image" src="https://github.com/user-attachments/assets/ff7cea4c-d7c2-4b33-aa42-93059134c10b" />
 
@@ -22,8 +23,9 @@ sudo vi /etc/hostname
 
 ubuntu should be the only phrase in the file, change it to docker01-dylan
 
-
+```text
 sudo vi /etc/cloud/cloud.cfg
+```
 
 <img width="678" height="58" alt="image" src="https://github.com/user-attachments/assets/d7e9cadc-2a78-437e-9cdd-019c3cd48afb" />
 
