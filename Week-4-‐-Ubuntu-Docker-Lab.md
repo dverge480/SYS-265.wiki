@@ -30,6 +30,7 @@ sudo vi /etc/cloud/cloud.cfg
 ```text
 sudo apt-get install realmd
 realm discover dylan.local
+```
 
 
 
