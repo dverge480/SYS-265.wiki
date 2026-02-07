@@ -26,4 +26,10 @@ sudo vi /etc/cloud/cloud.cfg
 <img width="678" height="58" alt="image" src="https://github.com/user-attachments/assets/d7e9cadc-2a78-437e-9cdd-019c3cd48afb" />
 
 
+### Adding Docker to the Realm
+```text
+sudo apt-get install realmd
+realm discover dylan.local
+
+
 
