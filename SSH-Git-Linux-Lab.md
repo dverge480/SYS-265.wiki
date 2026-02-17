@@ -22,3 +22,16 @@ git remote set-url origin https://USERNAME:TOKEN@github.com/USERNAME/REPOSITORY
 ```
 
 Now you should have a SYS-265 folder. Copy your netplan, hosts, and other essential information about the docker config into the folder. Most of these should be in the /etc folder on your Linux machine.
+
+To push the changes, go to your SYS-265 folder and execute the following:
+
+```text
+git config user.email ___
+git config user.name dverge480
+git add .
+git commit -m "added a README.md file" 
+git push
+```
+
+
+aaa
