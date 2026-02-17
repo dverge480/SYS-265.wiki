@@ -33,6 +33,6 @@ git add .
 git commit -m "added a README.md file" 
 git push
 ```
-s
 
-aaa
+
+Install Git on Windows using the defaults. The commands are the same on both Linux and Windows specifically in regards to git. Folder navigation commands may vary.
