@@ -36,3 +36,30 @@ git push
 
 
 Install Git on Windows using the defaults. The commands are the same on both Linux and Windows specifically in regards to git. Folder navigation commands may vary.
+
+On mgmt01, clone your repo.
+
+
+```text
+cd ~/Path/To/Repo/SYS265
+mkdir mgmt01
+cd mgmt01
+hostname
+echo hostname >> README.md
+git add .
+git commit -m "added a readme"
+git push
+
+echo $(hostname) >> README.md
+```
+
+
+Now on docker01, pull from the repo to update it.
+
+```text
+git status
+git pull
+```
+
+
+
