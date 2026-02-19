@@ -56,6 +56,8 @@ echo $(hostname) >> README.md
 
 Now on docker01, pull from the repo to update it.
 
+
+
 ```text
 git status
 git pull
