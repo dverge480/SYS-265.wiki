@@ -13,3 +13,17 @@ Above demonstrates the template for a powershell script that can add a new OU, d
 
 ### Event Log
 
+With the new GPO setting, run gpupdate /force on WKS01, and then allow the restart when prompted. Log on WKS01 under your regular named account and the new GPO should have installed Putty.
+
+To prove that the update went through via a GPO SW Deployment, I can examine log events.
+
+Event Viewer > Windows logs > System > Filter Current Log. In this filter: Event level = Information, Event Sources = Application Management Group Policy
+
+
+<img width="697" height="488" alt="Screenshot 2026-02-28 003409" src="https://github.com/user-attachments/assets/036a63a5-0ca9-43be-be96-2a601c156a09" />
+
+
+You can also use the pwoershell command demonstrated below.
+
+
+<img width="1089" height="278" alt="Screenshot 2026-02-28 003521" src="https://github.com/user-attachments/assets/4eae08c5-8bde-4576-9dc2-3d3bd4446c90" />
