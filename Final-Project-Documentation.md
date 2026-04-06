@@ -49,5 +49,7 @@ Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 
 Install-ADDSForest -DomainName final.local
 
+<img width="940" height="107" alt="image" src="https://github.com/user-attachments/assets/47ee09ed-91c5-4c12-9a97-ae2074628b46" />
+
 
 
