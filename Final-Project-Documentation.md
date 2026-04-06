@@ -14,3 +14,9 @@ Assign the interfaces as shown in the screenshot above.
 <img width="886" height="158" alt="image" src="https://github.com/user-attachments/assets/e606d415-ec55-455b-a1a6-f2afbc08946e" />
 
 
+Configure the IP addresses as needed and visit the pfsense webpage on a workstation upon completion.
+
+<img width="1440" height="165" alt="image" src="https://github.com/user-attachments/assets/bda740d7-ad70-4634-9d47-d15cb31c2b3a" />
+
+
+...
