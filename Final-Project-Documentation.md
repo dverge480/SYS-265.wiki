@@ -39,3 +39,15 @@ The same configuration is on wks02-final, but with a .101 IP address. Names are 
 ### dc01-final & dc02-final
 
 Set up the corresponding IP address with each referring to the Network Diagram.
+
+
+Use sconfig to set the network settings, hostname, and verify timezone.
+
+Then, exit to command line and execute the following commands:
+
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+
+Install-ADDSForest -DomainName final.local
+
+
+
