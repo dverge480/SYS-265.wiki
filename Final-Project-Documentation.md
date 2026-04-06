@@ -1,4 +1,5 @@
 # Initial Configuration
+<img width="688" height="1008" alt="image" src="https://github.com/user-attachments/assets/b33f7025-643c-4937-885f-9c47e4785aaa" />
 
 
 ### fw01-final
