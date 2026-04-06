@@ -52,4 +52,6 @@ Install-ADDSForest -DomainName final.local
 <img width="940" height="107" alt="image" src="https://github.com/user-attachments/assets/47ee09ed-91c5-4c12-9a97-ae2074628b46" />
 
 
+<img width="787" height="432" alt="image" src="https://github.com/user-attachments/assets/6d81fa27-d1b1-4121-a953-e991ecaa68ba" />
+
 
