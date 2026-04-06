@@ -23,3 +23,6 @@ Also, ping google.com to test outward network connection:
 <img width="1157" height="204" alt="image" src="https://github.com/user-attachments/assets/336f10d3-95e5-4445-b3ff-effc82f8125f" />
 
 
+### wks01-final & wks02-final
+
+Change the hostnames on each machine once logged in. Then set the network as follows:
