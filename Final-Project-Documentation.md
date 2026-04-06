@@ -19,4 +19,7 @@ Configure the IP addresses as needed and visit the pfsense webpage on a workstat
 <img width="1440" height="165" alt="image" src="https://github.com/user-attachments/assets/bda740d7-ad70-4634-9d47-d15cb31c2b3a" />
 
 
-...
+Also, ping google.com to test outward network connection:
+<img width="1157" height="204" alt="image" src="https://github.com/user-attachments/assets/336f10d3-95e5-4445-b3ff-effc82f8125f" />
+
+
