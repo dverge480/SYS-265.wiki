@@ -56,3 +56,15 @@ Install-ADDSForest -DomainName final.local
 
 **On dc02-final, simply setup networking and join the domain**
 
+Using the command below, promote the dc to a Domain Controller.
+
+```
+Install-ADDSDomainController `
+  -InstallDns `
+  -Credential (Get-Credential "final\Administrator") `
+  -DomainName "final.local" `
+  -SafeModeAdministratorPassword (ConvertTo-SecureString -AsPlainText "YourPassword123!" -Force)
+
+```
+
+
