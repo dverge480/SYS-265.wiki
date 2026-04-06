@@ -30,3 +30,12 @@ Change the hostnames on each machine once logged in. Then set the network as fol
 <img width="448" height="528" alt="image" src="https://github.com/user-attachments/assets/217fa70c-9b6f-4c63-80a6-bb3c5e060357" />
 
 The same configuration is on wks02-final, but with a .101 IP address. Names are changed, and the only thing that will be changed after this is the domain and DNS server.
+
+
+
+
+
+
+### dc01-final & dc02-final
+
+Set up the corresponding IP address with each referring to the Network Diagram.
