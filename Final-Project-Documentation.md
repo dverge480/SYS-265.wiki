@@ -68,3 +68,18 @@ Install-ADDSDomainController `
 ```
 
 
+### mgmt01-final
+
+First, cable and setup the networking in coordination with the networking diagram.
+
+Next, add the DC servers in server manager.
+
+Now, Install ADDS roles and DNS managing roles on the mgmt server.
+
+<img width="1178" height="233" alt="image" src="https://github.com/user-attachments/assets/5730d546-92e5-43e1-9b81-5099693c07f6" />
+
+Now, make sure the PTR and AAAA records are correct on both DCs.
+
+<img width="228" height="184" alt="image" src="https://github.com/user-attachments/assets/e0e8f3f8-ee14-430a-8a86-0114b2fc2991" />
+
+<img width="634" height="309" alt="image" src="https://github.com/user-attachments/assets/0f1498e9-f151-4501-b69c-ffbf69dd9298" />
