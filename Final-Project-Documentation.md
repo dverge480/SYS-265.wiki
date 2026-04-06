@@ -31,7 +31,7 @@ Change the hostnames on each machine once logged in. Then set the network as fol
 
 The same configuration is on wks02-final, but with a .101 IP address. Names are changed, and the only thing that will be changed after this is the domain and DNS server.
 
-
+After DC 1 and 2 are configured, go back and change the DNS servers to the DC IP addresses. Also, be sure that wks is domain joined. After this, the setup is complete.
 
 
 
